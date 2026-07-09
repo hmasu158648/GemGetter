@@ -1,3 +1,5 @@
+# Gem Getter
+
 ## 概要
 
 GEM GETTER は、Webカメラ入力と MediaPipe の姿勢認識を利用しながら、  
@@ -197,7 +199,7 @@ MediaPipe 関連ゲームオブジェクトにアタッチされていたスク�
 
 Windows 向けのビルド版は GitHub Release で配布しています。
 
-[ビルド版 配布ページ](https://github.com/hmasu158648/GemCorrector/releases/tag/v1.0.0)
+[ビルド版 配布ページ](https://github.com/hmasu158648/GemGetter/releases/tag/v1.0.0)
 <br>
 <br>
 
@@ -205,7 +207,7 @@ Windows 向けのビルド版は GitHub Release で配布しています。
 
 ゲーム内容や操作の様子が分かる動画は Github Releaseでご確認いただけます。
 
-[紹介動画](https://github.com/hmasu158648/GemCorrector/releases/tag/v1.0.0)
+[紹介動画](https://github.com/hmasu158648/GemGetter/releases/tag/v1.0.0)
 
 <br>
 <br>

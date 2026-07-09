@@ -208,9 +208,9 @@ Windows 向けのビルド版は GitHub Release で配布しています。
 ゲーム内容や操作の様子が分かる動画は Github Releaseでご確認いただけます。
 
 [紹介動画](https://github.com/hmasu158648/GemGetter/releases/tag/v1.0.0)
+<br>
+<br>
 
-<br>
-<br>
 ## 開発で意識したこと
 
 - 採用担当者の方が短時間で処理の流れを追えるように、ゲームロジックを複数のスクリプトに分けました。

@@ -18,6 +18,8 @@ Asset Store 素材、有償素材、二次配布が制限される可能性の�
 そのため、Unity プロジェクト全体ではなく、自作スクリプトや関連資料を中心に構成しています。
 
 実行ファイル本体は Windows ビルド版を Github Releaseページで配布しています。
+
+[ビルド版 配布ページ](https://github.com/hmasu158648/GemGetter/releases/tag/v1.0.0)
 <br>
 <br>
 

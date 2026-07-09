@@ -58,7 +58,7 @@ GEM GETTER は、Webカメラ入力と MediaPipe による手のトラッキン�
 - DOTween
 - Unity UI
 - Cinemachine
-- PlayerPrefs によるスコア保存
+- PlayerPrefs
   <br>
   <br>
 

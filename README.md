@@ -18,7 +18,8 @@ GEM GETTER は、Webカメラ入力と MediaPipe による手のトラッキン�
   そのため、Unity プロジェクト全体ではなく、自作スクリプトや関連資料を中心に構成しています。
 
 <br>
-実行ファイル本体は Windows ビルド版を Github Releaseページで配布しています。
+実行ファイル本体は Windows ビルド版を Github Releaseページで配布しています。  
+<br><br>
 
 [ビルド版 配布ページ](https://github.com/hmasu158648/GemGetter/releases/tag/v1.0.0)
 <br>

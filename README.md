@@ -2,7 +2,8 @@
 
 ## 概要
 
-GEM GETTER は、カメラ入力と MediaPipe の姿勢認識を利用しながら、落下してくる宝石を集めてスコアを伸ばす Unity 製ゲームです。
+GEM GETTER は、カメラ入力と MediaPipe の姿勢認識を利用しながら、
+落下してくる宝石を集めてスコアを伸ばすUnity 製ゲームです。
 
 本リポジトリは、企業提出用に自作コードを中心として公開するためのものです。
 Asset Store 素材、有償素材、二次配布が制限される可能性のある素材を含めない方針のため、
@@ -179,19 +180,17 @@ MediaPipe 関連コンポーネントや当たり判定用オブジェクトと�
 
 ## Windows ビルド版の入手方法
 
-Windows 向けのビルド版は GitHub Release で配布予定です。
+Windows 向けのビルド版は GitHub Release で配布しています。
 
 - Release ページ:  
-  `準備中`
-
-配布版には、ゲームを実行するために必要な素材や設定を含める予定です。
+  [Releaseで見る](https://github.com/hmasu158648/GemCorrector/releases/tag/v1.0.0)
 
 ## プレイ動画・紹介動画
 
 ゲーム内容や操作の様子が分かる動画になります。
 
 - 紹介動画:  
-  [GitHub Release v1.0.0 で見る](https://github.com/hmasu158648/GemCorrector/releases/tag/v1.0.0)
+  [Releaseで見る](https://github.com/hmasu158648/GemCorrector/releases/tag/v1.0.0)
 
 ## 開発で意識したこと
 

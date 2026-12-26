@@ -11,7 +11,7 @@ MediaPipe で手の位置を検出し、画面上のカゴに反映していま�
 
 ## プレイ動画（2分36秒）
 
-https://github.com/user-attachments/assets/0194b73a-a11a-472a-a278-1d42661f2564
+https://github.com/user-attachments/assets/81d79352-6f69-44e2-bfb9-e012fec08513
 
 ## ゲーム内容
 

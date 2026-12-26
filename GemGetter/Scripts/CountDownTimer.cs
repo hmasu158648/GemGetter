@@ -40,10 +40,10 @@ namespace GemCorrecter
     public Text countDownText;
 
     /// <summary>
-    /// 残り時間（秒）です。初期値は30秒です。
+    /// 残り時間（秒）です。初期値は60秒です。
     /// </summary>
     [Tooltip("現在の残り時間（秒）です。")]
-    public float timeRemaining = 30f;
+    public float timeRemaining = 60f;
 
     /// <summary>
     /// すでにシーン遷移を開始したかどうかのフラグです。

@@ -9,9 +9,9 @@ MediaPipe で手の位置を検出し、画面上のカゴに反映していま�
 
 [Windows 版をダウンロード](https://github.com/hmasu158648/GemGetter/releases/tag/v1.0.0) ｜ [仕様書（PDF）](GemGetter/仕様書/GemGetter仕様書.pdf) ｜ [プレゼンテーション資料（PDF）](GemGetter/仕様書/GemGetterプレゼンテーション資料.pdf) ｜ [ソースコード](GemGetter/Scripts)
 
-## プレイ動画（2分36秒）
+## プレイ動画（1分50秒）
 
-https://github.com/user-attachments/assets/81d79352-6f69-44e2-bfb9-e012fec08513
+https://github.com/user-attachments/assets/2b765c1d-8f46-4815-bae7-4ea88e51f434
 
 ## ゲーム内容
 
